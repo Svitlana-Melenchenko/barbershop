@@ -273,7 +273,13 @@ body {
 
 /* ===================================================================Price */
 .price {
+  max-width: 1600px;
+  margin: 0 auto;
   background-color: var(--bg-dark);
+  background-image: url(../img/price/bg-img_desk@1x.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
 .section {
 }
